@@ -1,0 +1,26 @@
+.button {
+    padding: 25px;
+    margin: 0 5px;
+    border: 2px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: rgb(241, 241, 241);
+    width: 67px;
+}
+
+.button:hover {
+    background-color: rgb(218, 217, 217);
+}
+
+.row {
+    margin: 5px 0;
+}
+
+input {
+    padding: 10px 31px;
+    width: 250px;
+    /* margin-left: -35px; */
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 23px;
+}
